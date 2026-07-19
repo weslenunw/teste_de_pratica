@@ -1,0 +1,23 @@
+/* Desafio:
+1. Centralizar conteúdo
+2. Usar Flexbox
+3. Responsividade
+4. Hover nos botões
+5. Sombras
+6. Bordas arredondadas */
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+}
+
+header{
+    padding:20px;
+    background:#1565c0;
+    color:white;
+}
+
+main{
+    padding:20px;
+}
